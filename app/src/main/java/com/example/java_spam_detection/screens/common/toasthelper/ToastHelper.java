@@ -1,0 +1,26 @@
+package com.example.java_spam_detection.screens.common.toasthelper;
+
+import android.content.Context;
+import android.widget.Toast;
+
+import com.example.java_spam_detection.R;
+
+public class ToastHelper {
+    private final Context mContext;
+
+    public ToastHelper(Context mContext) {
+        this.mContext = mContext;
+    }
+
+    public void showUseCaseError() {
+        Toast.makeText(mContext, R.string.error_network_call_failed, Toast.LENGTH_SHORT).show();
+    }
+
+    public void showDataNotFound() {
+        Toast.makeText(mContext, "Data tidak ada", Toast.LENGTH_SHORT).show();
+    }
+
+    public void showMsgRandom(String msg) {
+        Toast.makeText(mContext, msg, Toast.LENGTH_SHORT).show();
+    }
+}

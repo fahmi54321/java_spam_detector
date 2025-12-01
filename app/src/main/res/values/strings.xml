@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">java_spam_detection</string>
+    <string name="error_network_call_failed">network call failed</string>
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="masukkan_teks_pesan">Masukkan teks pesan...</string>
+    <string name="predict">Predict</string>
+    <string name="spam_detector">Spam Detector</string>
+    <string name="masukkan_pesan">Masukkan Pesan</string>
+    <string name="tulis_pesan">Tulis pesan...</string>
+    <string name="analisa">Analisa</string>
+    <string name="hasil">Hasil:</string>
+    <string name="belum_ada_hasil">Belum ada hasil</string>
+    <string name="spam">Spam Detector</string>
+</resources>

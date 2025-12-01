@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".screens.spam.SpamFragment">
+
+    <!-- Background Gradient -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:background="@drawable/bg_gradient"/>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="24dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Title -->
+            <TextView
+                android:text="@string/spam_detector"
+                android:textSize="32sp"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"
+                android:gravity="center"
+                android:layout_marginBottom="28dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+            <!-- Glass Card Input -->
+            <LinearLayout
+                android:padding="20dp"
+                android:background="@drawable/glass_card"
+                android:orientation="vertical"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <TextView
+                    android:text="@string/masukkan_pesan"
+                    android:textSize="18sp"
+                    android:textColor="#FFFFFF"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+
+                <EditText
+                    android:id="@+id/edt_input"
+                    android:layout_marginTop="14dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="140dp"
+                    android:background="@drawable/glass_input"
+                    android:padding="16dp"
+                    android:gravity="top"
+                    android:textSize="16sp"
+                    android:textColor="#FFFFFF"
+                    android:hint="@string/tulis_pesan"
+                    android:textColorHint="#88FFFFFF"/>
+
+                <!-- Button Glow -->
+                <TextView
+                    android:id="@+id/tv_predict"
+                    android:text="@string/analisa"
+                    android:textSize="18sp"
+                    android:gravity="center"
+                    android:textStyle="bold"
+                    android:layout_marginTop="22dp"
+                    android:padding="16dp"
+                    android:textColor="#FFFFFF"
+                    android:background="@drawable/btn_glow"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"/>
+            </LinearLayout>
+
+            <!-- Card Hasil -->
+            <ProgressBar
+                android:id="@+id/progress"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:layout_marginTop="24dp"
+                android:visibility="gone"
+                android:layout_gravity="center"/>
+            <LinearLayout
+                android:id="@+id/card_result"
+                android:padding="20dp"
+                android:layout_marginTop="24dp"
+                android:orientation="vertical"
+                android:background="@drawable/glass_card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <TextView
+                    android:id="@+id/tv_result_title"
+                    android:text="@string/hasil"
+                    android:textSize="18sp"
+                    android:textColor="#FFFFFF"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"/>
+
+                <TextView
+                    android:id="@+id/tv_result_predict"
+                    android:text="@string/belum_ada_hasil"
+                    android:textSize="16sp"
+                    android:textColor="#DDFFFFFF"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"/>
+            </LinearLayout>
+
+        </LinearLayout>
+    </ScrollView>
+
+</RelativeLayout>
